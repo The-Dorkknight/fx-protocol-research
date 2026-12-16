@@ -491,6 +491,14 @@ D8001 = 0x5EB1 = 24241.
 The tests were run with **PLC Ladder** (ladder / schematic / logic-gate designer, monitor and probe), kept in its own repo
 `plc-ladder`. This repo holds the findings, not the app.
 
+## Research paper
+
+**FX3U clone PLC: programming-port protocol research** (version 0.1.1-wip, first published 16 December 2026) · [PDF](paper/FX3U-Clone-Research.pdf)
+
+The paper's text and figures: [CC BY-SA 4.0](paper/LICENSE.md)
+
+**How to cite:** Armstrong, M. (2026). *FX3U clone PLC: programming-port protocol research.* Version 0.1.1-wip, 16 December 2026.
+
 ## Licence
 
 PolyForm Noncommercial 1.0.0, see [`LICENSE.md`](LICENSE.md).
