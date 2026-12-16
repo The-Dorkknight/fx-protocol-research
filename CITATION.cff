@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these findings, please cite them."
+title: "FX3U clone PLC: programming-port protocol research"
+type: dataset
+authors:
+  - family-names: Armstrong
+    given-names: Matthew
+    alias: The-Dorkknight
+date-released: 2026-12-16
+version: 0.1.1-wip
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/The-Dorkknight/fx-protocol-research"
+keywords: [Mitsubishi FX, FX3U, PLC, reverse engineering, programming port, GX Works2]
